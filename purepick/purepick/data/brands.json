@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "last_updated": "2026-08-26",
+  "brands": [
+    {
+      "id": "example-brand",
+      "name": "Example Brand Co.",
+      "category": "makeup",
+      "status": "flagged",
+      "status_note": "Reported boycott ties to a documented cause",
+      "sources": [
+        {
+          "title": "News outlet name — headline summary",
+          "url": "https://example.com/article",
+          "date": "2026-06-01"
+        }
+      ],
+      "alternatives": [
+        {
+          "name": "Alternative Brand",
+          "reason": "Independently verified, no reported ties",
+          "price_tier": "similar"
+        }
+      ],
+      "donation_fallback": {
+        "shown_when": "no_verified_alternative",
+        "causes": [
+          {
+            "name": "Example verified charity",
+            "url": "https://example-charity.org/donate",
+            "focus": "meals"
+          }
+        ]
+      },
+      "last_reviewed": "2026-08-01"
+    },
+    {
+      "id": "unknown-brand-example",
+      "name": "Unclear Status Brand",
+      "category": "watches",
+      "status": "unknown",
+      "status_note": "We don't know yet — no verified public reporting found",
+      "sources": [],
+      "alternatives": [],
+      "donation_fallback": null,
+      "last_reviewed": "2026-08-10"
+    },
+    {
+      "id": "example-brand-no-alt",
+      "name": "Example Watch Co.",
+      "category": "watches",
+      "status": "flagged",
+      "status_note": "Reported boycott ties to a documented cause — no verified ethical alternative found yet in this category",
+      "sources": [
+        {
+          "title": "News outlet name — headline summary",
+          "url": "https://example.com/watch-article",
+          "date": "2026-05-14"
+        }
+      ],
+      "alternatives": [],
+      "donation_fallback": {
+        "shown_when": "no_verified_alternative",
+        "causes": [
+          {
+            "name": "Sponsor a child's education",
+            "url": "https://example-charity.org/sponsor",
+            "focus": "education"
+          },
+          {
+            "name": "Fund school meals in Nigeria",
+            "url": "https://example-charity.org/meals",
+            "focus": "meals"
+          }
+        ]
+      },
+      "last_reviewed": "2026-08-05"
+    }
+  ]
+}
