@@ -1,4 +1,4 @@
-const DATA_URL = "https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/purepick/main/data/brands.json";
+const DATA_URL = "https://raw.githubusercontent.com/ft-aisha/purepick/refs/heads/main/purepick/purepick/data/brands.json";
 
 const searchInput = document.getElementById("search");
 const resultsEl = document.getElementById("results");
